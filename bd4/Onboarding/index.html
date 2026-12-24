@@ -1000,12 +1000,14 @@ h3,h4{letter-spacing:-.012em}
 .onb-cover.cv3{padding-top:clamp(12px,3vh,72px);padding-bottom:clamp(12px,3vh,72px)}
 .cv3-title{font-size:clamp(28px,min(5.6vw,7.4vh),76px)}
 .cv3-sub{font-size:clamp(14px,min(1.5vw,2.2vh),20px);margin-top:clamp(8px,1.6vh,22px)}
-.cv3-stage{width:min(100%,max(700px,calc((100vh - var(--hdr) - 24vh - 230px) * 2.5)));width:min(100%,max(700px,calc((100svh - var(--hdr) - 24vh - 230px) * 2.5)));margin-top:clamp(64px,8vh,130px);margin-bottom:clamp(30px,4.5vh,44px)}
 /* short windows: swap the timeline graphic for the four milestone cards in a row so the slide still fits */
-@media (max-height:768px) and (min-width:901px){.cv3-stage{display:none}.cv3 .cv-list{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(16px,4vh,40px)}}
+@media (max-height:620px) and (min-width:901px){.cv3-stage{display:none}.cv3 .cv-list{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(16px,4vh,40px)}}
 .cv3 .cv-card-m{display:flex;flex-direction:column;gap:4px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:var(--sh-card)}
 .cv3 .cv-card-m .oc-day{font-family:'Inter',system-ui,sans-serif;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--green);font-weight:700}
 .cv3 .cv-card-m .oc-title{font-size:15px;font-weight:600;color:var(--ink);line-height:1.3}
+/* timeline graphic spans the full width; its height takes whatever the slide has left */
+.cv3-stage{width:100%;aspect-ratio:auto;height:clamp(200px,calc(100vh - var(--hdr) - 24vh - 230px),460px);height:clamp(200px,calc(100svh - var(--hdr) - 24vh - 230px),460px);margin-top:clamp(64px,8vh,130px);margin-bottom:clamp(30px,4.5vh,44px)}
+.cv3-stage svg path{vector-effect:non-scaling-stroke}
 </style>
 </head>
 <body>
@@ -1106,7 +1108,7 @@ h3,h4{letter-spacing:-.012em}
     <h1 class="onb-cover-title cv3-title">Value in the <span class="g">First Minute.</span><br>Momentum for <span class="g">Thirty Days.</span></h1>
     <p class="onb-cover-sub cv3-sub">Turn a cold start into an immediate win, then coach that momentum until it becomes a habit.</p>
     <div class="cv3-stage" id="cv3-stage">
-      <svg viewBox="0 0 1000 400" aria-hidden="true">
+      <svg viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true">
         <defs><linearGradient id="cv3g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BCD9D1" stop-opacity=".55"/><stop offset="1" stop-color="#BCD9D1" stop-opacity="0"/></linearGradient></defs>
         <path id="cv3-fill" fill="url(#cv3g)" d=""/>
         <path id="cv3-arc" d="M0,330 C200,330 300,310 420,270 C540,230 640,170 760,150 C860,133 930,128 1000,126" fill="none" stroke="#AFCFC6" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 11"/>
