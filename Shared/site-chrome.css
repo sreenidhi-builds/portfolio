@@ -30,7 +30,7 @@ html[data-theme="dark"] .nav, html[data-theme="dark"] .site-footer{
   --sc-hover-border:#F8C337; --sc-hover-ink:#F8C337; --sc-hover-gold:#F8C337;
   --sc-shadow:none;
   --sc-corner-bg:#F8C337; --sc-corner-edge:#0a0a0a;
-  --sc-stack-bg:rgba(235,235,240,.5); --sc-stack-filter:grayscale(1); --sc-stack-hover:rgba(248,195,55,.45);
+  --sc-stack-bg:#cfcfd4; --sc-stack-filter:grayscale(1); --sc-stack-hover:rgba(248,195,55,.45);
   --sc-gold:#F8C337; --sc-gold-soft:#F8C337;
   --sc-page-rgb:10,10,10;
 }
@@ -228,3 +228,7 @@ html[data-theme="dark"] .site-footer--blue{ --sf-bg:#121212; --sf-ink:#f5f5f5; -
 .sf-name.sf-armed.is-in{ opacity:1; transform:none; }
 @media (max-width:620px){ .site-footer{ padding:44px 20px 22px; } .sf-name{ margin-top:48px; } }
 @media (prefers-reduced-motion: reduce){ .sf-name.sf-armed{ transition:none; } }
+
+/* dark mode: the Resume button turns solid grey on hover (no transparency), header and footer */
+html[data-theme="dark"] .nav-resume:hover, html[data-theme="dark"] .sf-resume:hover, html[data-theme="dark"] .sf-resume:focus-visible{ background:#2c2c2e; backdrop-filter:none; -webkit-backdrop-filter:none; }
+html[data-theme="dark"] .nav-resume:hover .nav-resume-stack img, html[data-theme="dark"] .sf-resume:hover .sf-stack img{ background:#cfcfd4; }

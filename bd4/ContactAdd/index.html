@@ -588,6 +588,12 @@
 h1,h2,h3,h4,.serif,.quote-serif,.pill-metric,.cover-title,.num{font-family:'Bricolage Grotesque','Inter',system-ui,sans-serif}
 .eyebrow,.tag,.chip,.label-sm,.fh .fh-n,.pc-n,.pc-more,.hc-view,.hc-chip,.bk-note span,.hb-who,.hb-layers .h,.hb-spec .h,.hb-spec em,.fr-bar,.fr-row em,.fr-q em,.bk-swipe,.draft-tag{font-weight:600}
 html,body{overflow-x:clip}
+
+/* landing slide: exactly one screen (viewport minus the sticky header), whatever the window size */
+:root{--hdr:74px}
+@media (max-width:620px){:root{--hdr:60px}}
+.cover-hero{min-height:calc(100vh - var(--hdr));min-height:calc(100svh - var(--hdr));padding:clamp(24px,5vh,100px) 0}
+.cover-title{font-size:clamp(34px,min(7vw,11vh),88px)}
 </style>
 </head>
 <body>

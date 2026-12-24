@@ -8,7 +8,7 @@
   var SVG_MARKUP = {
     'home': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-hidden="true">'
       + '<rect width="1600" height="900" fill="#050505"/>'
-      + '<g id="message" fill="#F4F1E8" text-anchor="middle" font-family="\'Courier New\', monospace" letter-spacing="6">'
+      + '<g id="message" fill="#F4F1E8" text-anchor="middle" font-family="\'Inter\', system-ui, sans-serif" letter-spacing="6">'
       + '<text x="800" y="340" font-size="20">BACK TO THE BEGINNING.</text>'
       + '<text x="800" y="560" font-size="15" letter-spacing="5">RETURNING HOME...</text>'
       + '</g>'
@@ -29,7 +29,7 @@
       + '</svg>',
     'case-study': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-hidden="true">'
       + '<rect width="1600" height="900" fill="#050505"/>'
-      + '<g id="message" fill="#F4F1E8" text-anchor="middle" font-family="\'Courier New\', monospace" letter-spacing="6">'
+      + '<g id="message" fill="#F4F1E8" text-anchor="middle" font-family="\'Inter\', system-ui, sans-serif" letter-spacing="6">'
       + '<text x="800" y="365" font-size="20">LET’S LOOK CLOSER.</text>'
       + '<text x="800" y="535" font-size="15" letter-spacing="5">OPENING THE CASE STUDY...</text>'
       + '</g>'
@@ -49,7 +49,7 @@
       + '</svg>',
     'about-me': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-hidden="true">'
       + '<rect width="1600" height="900" fill="#050505"/>'
-      + '<g id="message" fill="#F4F1E8" text-anchor="middle" font-family="\'Courier New\', monospace" letter-spacing="6">'
+      + '<g id="message" fill="#F4F1E8" text-anchor="middle" font-family="\'Inter\', system-ui, sans-serif" letter-spacing="6">'
       + '<text x="800" y="365" font-size="20">LET’S FOLLOW THE THREAD.</text>'
       + '<text x="800" y="535" font-size="15" letter-spacing="5">CONNECTING THE STORY...</text>'
       + '</g>'
