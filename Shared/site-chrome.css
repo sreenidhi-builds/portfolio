@@ -50,6 +50,10 @@ html :where(.nav, .site-footer) a{ color:inherit; text-decoration:none; }
   -webkit-mask-image:linear-gradient(to bottom, #000 68%, transparent); mask-image:linear-gradient(to bottom, #000 68%, transparent);
   opacity:0; transition:opacity .3s ease; }
 .nav.scrolled::before{ opacity:1; }
+/* hide-on-scroll (site-chrome.js). The extra 22px clears the backdrop fade; keyboard focus brings it back */
+header.nav{ transition:transform .3s ease, background-color .35s ease, color .35s ease, border-color .35s ease; }
+header.nav.nav--hidden:not(:has(:focus-visible)){ transform:translateY(calc(-100% - 22px)); }
+@media (prefers-reduced-motion: reduce){ header.nav{ transition:none; } }
 .nav-inner{ max-width:var(--container, 1280px); margin:0 auto; padding:11px 32px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
 .logo-wrap{ position:relative; display:flex; align-items:center; }
 .logo{ display:flex; align-items:center; gap:4px; }

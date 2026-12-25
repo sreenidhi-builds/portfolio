@@ -1,9 +1,17 @@
 /* Shared header + footer behaviour, loaded by all 5 pages. */
 (function(){
-  /* header: faded backdrop once the page has scrolled */
+  /* header: hides on scroll down, returns on scroll up; faded backdrop once the page has scrolled */
   var nav = document.querySelector('header.nav');
   if (nav){
-    var upd = function(){ nav.classList.toggle('scrolled', window.scrollY > 8); };
+    var lastY = window.scrollY;
+    var upd = function(){
+      var y = window.scrollY;
+      nav.classList.toggle('scrolled', y > 8);
+      if (y <= nav.offsetHeight || nav.querySelector('.mobile-menu.is-open')){ nav.classList.remove('nav--hidden'); }
+      else if (Math.abs(y - lastY) < 6){ return; } /* ignore jitter, keep accumulating */
+      else { nav.classList.toggle('nav--hidden', y > lastY); }
+      lastY = y;
+    };
     window.addEventListener('scroll', upd, { passive:true }); upd();
   }
 
