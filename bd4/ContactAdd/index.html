@@ -589,6 +589,40 @@ h1,h2,h3,h4,.serif,.quote-serif,.pill-metric,.cover-title,.num{font-family:'Bric
 .eyebrow,.tag,.chip,.label-sm,.fh .fh-n,.pc-n,.pc-more,.hc-view,.hc-chip,.bk-note span,.hb-who,.hb-layers .h,.hb-spec .h,.hb-spec em,.fr-bar,.fr-row em,.fr-q em,.bk-swipe,.draft-tag{font-weight:600}
 html,body{overflow-x:clip}
 
+.cover-ill{display:grid;grid-template-columns:repeat(3,minmax(0,230px));gap:clamp(20px,3vw,40px);justify-content:center;margin-top:clamp(28px,4vw,48px);text-align:left;width:100%}
+.ci-col{position:relative;display:flex;flex-direction:column;gap:10px;align-items:stretch}
+.ci-cap{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--slate2);text-align:center;margin-top:6px}
+.ci-search{display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--green);border-radius:999px;padding:10px 14px;font-size:13.5px;font-weight:600;color:var(--ink)}
+.ci-res,.ci-card{background:#fff;border:1px solid var(--line-dk);border-radius:14px;box-shadow:0 6px 18px rgba(20,40,35,.06)}
+.ci-res{display:flex;align-items:center;gap:10px;padding:10px 12px}
+.av{display:inline-block;flex:0 0 30px;width:30px;height:30px;border-radius:50%;background:#E2F0EC url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Ccircle cx='15' cy='12' r='4.6' fill='%23388074'/%3E%3Cpath d='M6.5 24a8.5 7 0 0 1 17 0z' fill='%23388074'/%3E%3C/svg%3E") center/cover;border:1.5px solid #6FB3A3;box-sizing:border-box}
+.av.lg{flex-basis:46px;width:46px;height:46px;margin:0 auto 8px}
+.ci-res b,.ci-card b{display:block;font-size:13.5px;font-weight:700;color:var(--ink);line-height:1.2}
+.ci-res small,.ci-card small{display:block;font-size:11.5px;color:var(--slate2);margin-top:2px}
+.ci-full{padding:16px 14px;text-align:center}
+.ci-tags{display:flex;gap:6px;justify-content:center;margin-top:10px}
+.ci-tags em{font-style:normal;font-size:10.5px;font-weight:600;color:var(--green-d);background:var(--mint);border-radius:999px;padding:3px 9px}
+.ci-btn{margin-top:12px;background:var(--green);color:#fff;font-size:12px;font-weight:600;border-radius:999px;padding:8px 0}
+.ci-stack{position:relative;height:116px;margin-top:6px}
+.ci-stack .ci-card{position:absolute;left:0;right:0}
+.ci-stack .s1{top:36px;display:flex;align-items:center;gap:10px;padding:12px;z-index:3}
+.ci-stack .s2{top:18px;left:10px;right:10px;height:70px;z-index:2;background:#F4F8F6}
+.ci-stack .s3{top:0;left:20px;right:20px;height:70px;z-index:1;background:#EAF2EF}
+@media(max-width:700px){.cover-ill{grid-template-columns:minmax(0,300px)}}
+.cover-hero{min-height:100vh}
+.hero2-sec{padding-block:clamp(24px,4vh,48px)!important}
+.hero2-sec .hero2-shot{max-width:calc((100svh - 110px)*.664);min-width:320px}
+.hc-legend,.hc-tags{display:none!important}
+
+@media(min-width:900px){.hero2-sec .hero2-grid{grid-template-columns:auto minmax(0,520px);justify-content:center;gap:clamp(48px,7vw,110px)}.hero2-sec .hero2-shot{width:calc((100svh - 110px)*.664)}}
+
+.ci-search{border:1.5px solid var(--ink)}
+.ci-search svg{stroke:#14231e}
+.ci-res,.ci-card{border-color:#E1E3E1;box-shadow:0 6px 18px rgba(0,0,0,.05)}
+.av{background-color:#EEF0EE;border-color:#C9CEC9;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Ccircle cx='15' cy='12' r='4.6' fill='%23888E89'/%3E%3Cpath d='M6.5 24a8.5 7 0 0 1 17 0z' fill='%23888E89'/%3E%3C/svg%3E")}
+.ci-tags em{color:#4a5550;background:#F0F2F0}
+.ci-btn{background:#14231e}
+.ci-stack .s2{background:#F6F7F6}.ci-stack .s3{background:#EEF0EE}
 /* landing slide: exactly one screen (viewport minus the sticky header), whatever the window size */
 :root{--hdr:74px}
 @media (max-width:620px){:root{--hdr:60px}}
@@ -760,11 +794,30 @@ html,body{overflow-x:clip}
   </div>
   <div class="wrap cover-inner center">
     <h1 class="cover-title">Turn Scattered Names<br>Into a <span style="color:var(--gold-ink)">Network</span></h1>
-    <p class="cover-sub">Adding people, one at a time or a thousand at once, and turning scattered names into a network you can actually work.</p>
+    <p class="cover-sub">Adding people, one at a time or a thousand at once</p>
+    <div class="cover-ill" aria-hidden="true">
+      <div class="ci-col">
+        <div class="ci-search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#388074" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>Harvey Machio</span></div>
+        <div class="ci-res"><i class="av"></i><div><b>Harvey Machio</b><small>Head of Growth · Techcorp</small></div></div>
+        <div class="ci-res"><i class="av"></i><div><b>Harvey Moore</b><small>Partner · Northline</small></div></div>
+        
+      </div>
+      <div class="ci-col">
+        <div class="ci-card ci-full"><i class="av lg"></i><b>Sarah Mitchell</b><small>VP of Sales · Salesforce</small><div class="ci-tags"><em>SaaS</em><em>Enterprise</em></div><div class="ci-btn">Add to network</div></div>
+        
+      </div>
+      <div class="ci-col">
+        <div class="ci-stack">
+          <div class="ci-card s3"></div><div class="ci-card s2"></div>
+          <div class="ci-card s1"><i class="av"></i><div><b>Daniel Kim</b><small>Partnerships · Microsoft</small></div></div>
+        </div>
+        
+      </div>
+    </div>
   </div>
 </section>
 
-<section>
+<section class="hero2-sec">
   <div class="wrap">
     <div class="hero2-grid">
       <div class="hero2-shot"><img class="hero2-ph" data-img="hero_phone" alt="BD4 mobile: finding Harvey Machio, checking LinkedIn and company"><img class="hero2-comp" data-img="hero_comp" alt="We Found a Match: Harvey Machio with Enrich Contact"></div>
@@ -882,15 +935,10 @@ html,body{overflow-x:clip}
         </div>
       </div>
     </div>
-    <div class="card mt-l">
-      <div class="cols2" style="gap:clamp(20px,4vw,48px);align-items:center">
-        <div>
-          <span class="label-sm" style="color:var(--green-d)">One unified queue</span>
-          <p class="mt-s" style="font-size:clamp(20px,2.1vw,26px);font-weight:600;line-height:1.2;color:var(--ink);white-space:nowrap">Same steps. Same cards. Same rules.</p>
-          <p style="color:var(--slate2);margin-top:8px;font-size:15px">No silos. No per-path edge cases.</p>
-        </div>
-        <div class="center"><p style="font-size:clamp(48px,7vw,80px);font-weight:700;line-height:1;color:var(--green);margin:0">5 <span>→</span> 1</p><span class="label-sm">paths, one queue</span></div>
-      </div>
+    <div class="mt-l">
+      <span class="eyebrow" style="color:var(--green)">One unified queue</span>
+      <p class="mt-s" style="font-size:clamp(18px,2vw,24px);font-weight:600;color:var(--green)">Same steps. Same cards. Same rules.</p>
+      <p style="color:var(--slate2);margin-top:8px;font-size:15px;max-width:70ch">Five paths, one queue. No silos, no per-path edge cases.</p>
     </div>
   </div>
 </section>
@@ -1049,7 +1097,7 @@ html,body{overflow-x:clip}
 <section>
   <div class="wrap">
     <span class="eyebrow">13 · How it was built</span>
-    <h2 class="mt-s">Four days with Claude, and the calls were mine</h2>
+    <h2 class="mt-s">Four days with Claude</h2>
     <p class="lead mt-m" style="max-width:none">Claude drafted fast. I wrote the spec, set the constraints and made the calls. Tap a day to see the real artifact.</p>
     <div class="hc-legend mt-m"><span class="hc-chip tool">Tool</span><span class="hc-chip ai">AI draft</span><span class="hc-chip human">Human call</span></div>
     <div class="grid g4 mt-m hc-grid reveal">
@@ -1227,21 +1275,21 @@ html,body{overflow-x:clip}
     <button class="cm-close" data-close aria-label="Close">×</button>
     <span class="eyebrow" style="color:var(--coral)">11 · The Draft System · Where I overruled the agent</span>
     <h3 id="ov-title" style="font-size:clamp(22px,3vw,32px);font-weight:800;margin-top:8px">What goes on a draft card</h3>
-    <p style="color:var(--slate2);margin-top:12px;font-size:15px;line-height:1.6">One draft list sits on the Add landing screen, fed by every entry source. The question was what each card should show when the sources know different amounts.</p>
+    <p style="color:var(--slate2);margin-top:12px;font-size:15px;line-height:1.6">One draft list on the Add screen, fed by every entry source. Each source knows a different amount, so what should a card show?</p>
     <div class="cm-visual"><img data-img="drafts_phone" alt="Drafts queue where every matched card shows name, role and company" class="cm-phone" style="width:min(190px,56%)"></div>
     <div class="cm-cols">
       <div class="flatcard">
         <span class="label-sm coral">What Claude suggested</span>
-        <p class="sub" style="font-size:14px;margin-top:12px">A fallback chain: show the name if there is one, else the first 60 characters of the raw input, else the email, else “From bulk upload”. Plus standard and sparse card types, and a priority ladder for Line 1 and Line 2 walking down name, company, email, LinkedIn URL.</p>
+        <p class="sub" style="font-size:14px;margin-top:12px">A fallback chain: name, else raw text, else email, else “From bulk upload”. Plus card variants and a priority ladder.</p>
       </div>
       <div class="flatcard">
         <span class="label-sm" style="color:var(--gold-ink)">What I chose</span>
-        <p class="sub" style="font-size:14px;margin-top:12px">If a match is found, the card is always name, role and company. No fallback chain, no provenance text, no sparse variants. Email returns only for Unresolved bulk rows, where the triplet can’t exist. Locked that way to simplify the logic.</p>
+        <p class="sub" style="font-size:14px;margin-top:12px">Always name, role and company. No fallbacks, no variants. Email only for unresolved bulk rows.</p>
       </div>
     </div>
     <div style="margin-top:20px">
       <span class="eyebrow" style="color:var(--gold-ink)">Why</span>
-      <p style="font-weight:600;margin-top:6px;font-size:15px">The LinkedIn and natural-language paths always resolve to name, role and company before a draft exists, one from the URL fetch, the other from the match screen. Only bulk upload can be sparse. Claude was building branches for states the flow structurally prevents, which would have meant conditional rendering for dev that never fires.</p>
+      <p style="font-weight:600;margin-top:6px;font-size:15px">LinkedIn and natural-language entries always resolve to name, role and company before a draft exists. Only bulk upload can be sparse. Claude was building for states the flow never reaches.</p>
     </div>
   </div>
 </div>
